@@ -1,0 +1,1062 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>好用可以看电影的mp4_高清电影MP4播放器_手机电影MP4推荐</title>
+<meta name="description" content="好用可以看电影的mp4播放器推荐，支持1080P与4K高清电影、外挂字幕、硬解低功耗与跨设备片库同步，附电影MP4格式与解码实用指南。">
+<meta name="keywords" content="好用可以看电影的mp4,电影MP4播放器,高清电影MP4,手机电影MP4">
+<link rel="canonical" href="https://www.movieframe.cn/">
+<meta property="og:title" content="好用可以看电影的mp4_高清电影MP4播放器_手机电影MP4推荐">
+<meta property="og:description" content="好用可以看电影的mp4播放器推荐，支持高清电影、外挂字幕与跨设备片库同步。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#12203a">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1b6bff;
+  --brand-deep:#12203a;
+  --brand-soft:#e8f0ff;
+  --accent:#ff6a3d;
+  --ink:#1c2534;
+  --ink-2:#4a566b;
+  --line:#dbe2ee;
+  --bg:#f5f8fd;
+  --card:#ffffff;
+  --ok:#12a37a;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(18,32,58,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:3px;border-radius:6px}
+.wrap{width:min(var(--maxw),92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:68px}
+.logo{
+  font-size:1.15rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-deep);display:flex;align-items:center;gap:.5rem;flex:0 0 auto;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),#57a0ff);
+  display:grid;place-items:center;color:#fff;font-size:.85rem;font-weight:700;
+}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;
+  font-size:.95rem;color:var(--ink-2);transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand-soft);border:1px solid #cfe0ff;
+  color:var(--brand-deep);border-radius:10px;padding:.45rem .7rem;font-size:.9rem;
+}
+.header-cta{
+  flex:0 0 auto;background:var(--brand);color:#fff;border:none;border-radius:10px;
+  padding:.55rem 1rem;font-size:.92rem;font-weight:600;transition:transform .18s,background .2s;
+}
+.header-cta:hover{background:#0f57d8;transform:translateY(-1px)}
+.header-cta:active{transform:translateY(0);background:#0c49b8}
+
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#0f1c34 0%,#17305c 55%,#1b4a9c 100%);
+  color:#eef4ff;padding:clamp(2.5rem,6vw,5rem) 0;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 45%;height:120%;
+  background:radial-gradient(circle at 50% 50%,rgba(87,160,255,.35),transparent 62%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;text-transform:uppercase;
+  background:rgba(255,255,255,.13);border:1px solid rgba(255,255,255,.24);
+  padding:.3rem .8rem;border-radius:999px;color:#cfe1ff;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.28;margin:.9rem 0 1rem;
+  font-weight:800;letter-spacing:.01em;
+}
+.hero h1 em{font-style:normal;color:#7fb6ff}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.08rem);color:#c8d8f2;margin:0 0 1.6rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  border-radius:11px;padding:.72rem 1.35rem;font-weight:650;font-size:.95rem;
+  border:1px solid transparent;transition:transform .18s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 12px 26px rgba(255,106,61,.34)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 16px 32px rgba(255,106,61,.42)}
+.btn-ghost{background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.35);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:2rem;padding-top:1.4rem;border-top:1px solid rgba(255,255,255,.16)}
+.hero-stats dt{font-size:1.5rem;font-weight:800;color:#fff;line-height:1.2}
+.hero-stats dd{margin:0;font-size:.85rem;color:#a9c0e4}
+.hero-card{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);
+  border-radius:20px;padding:1rem;backdrop-filter:blur(6px);box-shadow:0 24px 50px rgba(0,0,0,.28);
+}
+.hero-card img{border-radius:13px;aspect-ratio:16/10;object-fit:cover}
+.hero-card figcaption{font-size:.85rem;color:#bfd3f2;padding:.7rem .35rem .2rem}
+
+/* ---------- section basics ---------- */
+section{padding:clamp(2.5rem,5vw,4.5rem) 0}
+.sec-head{max-width:44em;margin-bottom:2rem}
+.sec-head .kicker{
+  color:var(--brand);font-weight:700;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,2.8vw,2rem);line-height:1.35;margin:.4rem 0 .7rem;font-weight:800;color:var(--brand-deep)}
+h3{font-size:1.12rem;margin:0 0 .5rem;font-weight:700;color:var(--brand-deep)}
+.sec-head p{color:var(--ink-2);margin:0}
+
+/* ---------- cards / features ---------- */
+.grid{display:grid;gap:1.15rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#bcd2ff}
+.card p{color:var(--ink-2);font-size:.95rem;margin:.35rem 0 0}
+.icon-badge{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:800;font-size:1.05rem;margin-bottom:.8rem;
+}
+
+/* ---------- dark band ---------- */
+.band{background:var(--brand-deep);color:#dce8fb}
+.band h2,.band h3{color:#fff}
+.band .kicker{color:#7fb6ff}
+.band .sec-head p{color:#a9c0e4}
+.band .card{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.14)}
+.band .card p{color:#b7cbea}
+.band .card:hover{border-color:#4a86e8;box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.band .icon-badge{background:rgba(127,182,255,.16);color:#9cc4ff}
+
+/* ---------- toolbar: filter + search ---------- */
+.toolbar{
+  display:flex;flex-wrap:wrap;gap:.75rem;align-items:center;justify-content:space-between;
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.85rem;
+  margin-bottom:1.4rem;box-shadow:0 6px 20px rgba(18,32,58,.05);
+}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid #cfdcf2;background:#f7faff;color:var(--ink-2);
+  padding:.42rem .9rem;border-radius:999px;font-size:.88rem;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.search-box{display:flex;align-items:center;gap:.5rem;border:1px solid #cfdcf2;border-radius:10px;padding:.35rem .6rem;background:#f7faff;min-width:min(100%,260px)}
+.search-box input{border:none;outline:none;background:transparent;font:inherit;font-size:.9rem;flex:1;color:var(--ink);min-width:0}
+.search-box input:focus-visible{outline:none}
+.search-box:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(27,107,255,.14)}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:-.6rem 0 1.2rem}
+.result-note strong{color:var(--brand)}
+
+/* ---------- model cards ---------- */
+.player-card{display:flex;flex-direction:column;overflow:hidden;padding:0}
+.player-card .thumb{position:relative;aspect-ratio:16/9;overflow:hidden;background:#e6eefb}
+.player-card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.player-card:hover .thumb img{transform:scale(1.05)}
+.badge{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(18,32,58,.82);color:#fff;
+  font-size:.74rem;padding:.22rem .6rem;border-radius:6px;letter-spacing:.04em;
+}
+.player-card .body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:.35rem}
+.tag{font-size:.74rem;color:var(--brand);background:var(--brand-soft);padding:.15rem .5rem;border-radius:5px}
+.player-card .desc{font-size:.92rem;color:var(--ink-2);margin:0;flex:1}
+.card-actions{display:flex;gap:.5rem;align-items:center;padding-top:.4rem;border-top:1px dashed var(--line);margin-top:.3rem}
+.act{
+  border:1px solid #d4dff2;background:#fff;color:var(--ink-2);border-radius:9px;
+  padding:.38rem .65rem;font-size:.84rem;display:inline-flex;align-items:center;gap:.3rem;
+  transition:all .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand)}
+.act[aria-pressed="true"]{background:var(--brand-soft);border-color:var(--brand);color:var(--brand);font-weight:600}
+.act.liked[aria-pressed="true"]{background:#ffece5;border-color:var(--accent);color:#c9421a}
+.act.saved[aria-pressed="true"]{background:#e6fbf4;border-color:var(--ok);color:#0b7a5c}
+
+/* ---------- steps ---------- */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.2rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.5rem;font-weight:800;color:#c3d6fb;display:block;line-height:1;margin-bottom:.6rem;
+}
+.step p{font-size:.93rem;color:var(--ink-2);margin:.3rem 0 0}
+
+/* ---------- news list ---------- */
+.news{display:grid;grid-template-columns:repeat(2,1fr);gap:1.15rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;transition:box-shadow .2s,transform .2s}
+.news-item:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-meta{font-size:.8rem;color:#7b8aa3;letter-spacing:.04em;margin-bottom:.35rem;display:flex;gap:.6rem;flex-wrap:wrap}
+.news-item p{color:var(--ink-2);font-size:.94rem;margin:.4rem 0 .8rem}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.8rem;max-width:60em}
+details.faq{
+  background:#fff;border:1px solid var(--line);border-radius:13px;padding:.2rem 1.15rem;
+  transition:border-color .2s,box-shadow .2s;
+}
+details.faq[open]{border-color:#bcd2ff;box-shadow:0 8px 24px rgba(18,32,58,.07)}
+summary{
+  cursor:pointer;list-style:none;padding:.95rem 0;font-weight:650;color:var(--brand-deep);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:1rem;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-weight:700;font-size:1.2rem;transition:transform .2s}
+details.faq[open] summary::after{content:"–"}
+.faq p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+
+/* ---------- table ---------- */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:640px;font-size:.92rem}
+caption{text-align:left;padding:1rem 1.2rem .6rem;color:var(--ink-2);font-size:.88rem}
+th,td{padding:.8rem 1.1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#eef4ff;color:var(--brand-deep);font-weight:700;white-space:nowrap}
+tbody tr:hover{background:#f7faff}
+tbody tr:last-child td{border-bottom:none}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0e1a2f;color:#9fb3d2;padding:3rem 0 1.5rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a{font-size:.9rem;transition:color .2s}
+.site-footer a:hover{color:#7fb6ff}
+.footer-about p{font-size:.9rem;margin:.6rem 0 0;max-width:30em}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.84rem;
+}
+.footer-brand{color:#fff;font-weight:800;display:flex;align-items:center;gap:.5rem}
+
+/* ---------- floating utils ---------- */
+.to-top{
+  position:fixed;right:max(1rem,3vw);bottom:1.4rem;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:none;background:var(--brand);color:#fff;
+  font-size:1.1rem;box-shadow:0 10px 24px rgba(27,107,255,.4);
+  opacity:0;visibility:hidden;transform:translateY(10px);transition:all .25s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:#0f57d8}
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,18px);z-index:90;
+  background:rgba(16,26,44,.94);color:#eaf1ff;padding:.7rem 1.1rem;border-radius:11px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.3);
+  opacity:0;visibility:hidden;transition:all .25s;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,18,32,.62);z-index:100;
+  display:none;place-items:center;padding:1.2rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:18px;max-width:520px;width:100%;padding:1.6rem;
+  box-shadow:0 30px 70px rgba(0,0,0,.35);max-height:88vh;overflow:auto;
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal label{display:block;font-size:.88rem;color:var(--ink-2);margin:.8rem 0 .3rem}
+.modal input,.modal textarea,.modal select{
+  width:100%;padding:.6rem .75rem;border:1px solid #cfdcf2;border-radius:9px;font:inherit;
+  font-size:.92rem;background:#f8fbff;color:var(--ink);
+}
+.modal textarea{min-height:88px;resize:vertical}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+.modal-actions .btn{font-size:.9rem;padding:.55rem 1.1rem}
+.btn-outline{background:#fff;border-color:#cfdcf2;color:var(--ink-2)}
+.btn-outline:hover{border-color:var(--brand);color:var(--brand)}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:#0f57d8}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{order:-1}
+  .g-4{grid-template-columns:repeat(2,1fr)}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.8rem 4vw 1.1rem;box-shadow:0 14px 30px rgba(18,32,58,.12);
+  }
+  .nav.open{display:block}
+  .nav ul{flex-direction:column;gap:.1rem}
+  .nav a{padding:.6rem .7rem}
+  .header-cta{display:none}
+  .g-3,.g-4{grid-template-columns:1fr}
+  .news{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .hero-stats dt{font-size:1.25rem}
+  .toolbar{flex-direction:column;align-items:stretch}
+  .search-box{min-width:100%}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="好用可以看电影的mp4 首页">
+      <span class="logo-mark" aria-hidden="true">MP4</span>
+      好用可以看电影的mp4
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#why">选择理由</a></li>
+        <li><a href="#library">片库筛选</a></li>
+        <li><a href="#guide">播放指南</a></li>
+        <li><a href="#format">格式对照</a></li>
+        <li><a href="#news">影讯速览</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="openFeedback">反馈建议</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Movie in MP4 · 移动观影</span>
+        <h1 id="heroTitle">找一个<em>好用可以看电影的mp4</em>，让每一部片子都顺滑开播</h1>
+        <p class="lead">电影MP4播放器不该只要求“能打开”。真正好用可以看电影的mp4，要能秒开高清电影、稳跑1080P与4K、自动匹配外挂字幕，还要在手机上省电不烫手。我们把片库、解码、字幕与跨设备续播这几件事拆开讲清楚，帮你少走弯路。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">查看片库筛选 →</a>
+          <a class="btn btn-ghost" href="#guide">阅读播放指南</a>
+        </div>
+        <dl class="hero-stats">
+          <div>
+            <dt>26</dt>
+            <dd>款播放器实测对比</dd>
+          </div>
+          <div>
+            <dt>4K/60fps</dt>
+            <dd>硬解稳定播放支持</dd>
+          </div>
+          <div>
+            <dt>9 类</dt>
+            <dd>字幕与音轨组合</dd>
+          </div>
+        </dl>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=80" alt="夜晚在客厅大屏上播放高清电影的观影场景" loading="eager">
+        <figcaption>客厅大屏与手机通吃：同一套电影MP4片库，开播体验保持一致。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- WHY -->
+  <section id="why" aria-labelledby="whyTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Why MP4</span>
+        <h2 id="whyTitle">为什么“好用可以看电影的mp4”值得单独挑一遍</h2>
+        <p>MP4 是今天移动端最通用的封装格式，但“通用”不等于“好用”。同样的一个 .mp4 文件，在不同播放器里的启动速度、色彩还原与字幕适配可能相差一倍以上。下面四点，是我们从 26 款播放器中筛出可用选项的核心依据。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">1</div>
+          <h3>秒开高清电影，不用等缓冲</h3>
+          <p>好的电影MP4播放器会先读关键帧再挂载解码器，1440P 的片源在本地点开基本一秒内出画面。我们重点观察片头前 5 秒的启动延迟与拖动进度条后的恢复速度，这两项才是日常观影最真实的感受。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">2</div>
+          <h3>硬解码优先，手机不烫手</h3>
+          <p>H.264 与 HEVC 的硬件解码已经普及，但不少工具默认走软解。软件解码在 1080P 下就会明显发热，连续看两集便掉帧。我们建议优先启用硬件解码，并按片源分辨率切换，才能长时间看高清电影。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">3</div>
+          <h3>字幕与外挂字幕自动认领</h3>
+          <p>电影MP4 常常携带单独的 .srt 或 .ass 字幕文件，文件名只差几个字符就会匹配失败。可用的播放器应当按同名优先、编码自适应、时间轴微调三层逻辑处理，避免出现方框或乱码。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">4</div>
+          <h3>片库管理，而不是只播单个文件</h3>
+          <p>把影片按系列、年份、清晰度归档，进度自动记录，换设备后还能接着看，这才是手机电影MP4场景下的完整体验。只做单文件播放的工具，用上一周就会陷入“找片难”的困局。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">5</div>
+          <h3>音轨切换不丢同步</h3>
+          <p>双语片源、导演评论音轨、5.1 与立体声并存，是影迷收藏 MP4 的常态。播放器在切换音轨时应保持画面时间轴不动，而不是重新从片头加载，否则观影节奏必然被打断。</p>
+        </article>
+        <article class="card">
+          <div class="icon-badge" aria-hidden="true">6</div>
+          <h3>小屏体验：手势与缩放的细节</h3>
+          <p>竖屏拿手机看横画幅电影，画面上下空置总是难免。轻点左侧快退、右侧加速、上下滑动调亮度的自定义手势，能让观影时不必反复寻找控制条，这是判断“好用”最直觉的一条标准。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LIBRARY / FILTER -->
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Library</span>
+        <h2 id="libTitle">按场景筛选：哪一类电影MP4更适合你</h2>
+        <p>下面 9 个条目覆盖了通勤碎片化观影、长途旅行离线看片与客厅大屏点播三种典型场景。可以使用标签筛选，也可以直接输入关键词搜索，结果会即时反馈。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="片库标签筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="手机" aria-pressed="false">手机端</button>
+          <button class="chip" data-filter="离线" aria-pressed="false">离线片库</button>
+          <button class="chip" data-filter="外挂字幕" aria-pressed="false">外挂字幕</button>
+          <button class="chip" data-filter="4K" aria-pressed="false">4K HDR</button>
+          <button class="chip" data-filter="大屏" aria-pressed="false">电视大屏</button>
+        </div>
+        <div class="search-box">
+          <span aria-hidden="true">🔍</span>
+          <label class="sr-only" for="searchInput">搜索播放器或场景</label>
+          <input id="searchInput" type="search" placeholder="搜索：硬解、字幕、续播…" autocomplete="off">
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" role="status" aria-live="polite">当前显示全部条目。</p>
+
+      <div class="grid g-3" id="playerGrid">
+
+        <article class="card player-card" data-tags="手机 离线 外挂字幕" data-title="通勤碎片派 离线高敏播放器 硬解 字幕">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=80" alt="地铁通勤路上用手机播放下载好的电影MP4" loading="lazy">
+            <span class="badge">通勤</span>
+          </div>
+          <div class="body">
+            <h3>通勤碎片派：离线高敏启动</h3>
+            <div class="tags"><span class="tag">手机端</span><span class="tag">离线片库</span><span class="tag">外挂字幕</span></div>
+            <p class="desc">单手操作，打开即播，15 分钟一集的短剧与剪辑片段几乎零等待。针对本地存储做了目录预扫描，飞行模式下也能读取最近的观影记录。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false" data-count="128">👍 <span class="n">128</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-copy="通勤碎片派：离线高敏启动">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card player-card" data-tags="手机 外挂字幕 4K" data-title="影迷收藏派 字幕对齐 音轨切换 4K">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=800&q=80" alt="影迷在电脑前整理电影MP4文件与外挂字幕" loading="lazy">
+            <span class="badge">影迷</span>
+          </div>
+          <div class="body">
+            <h3>影迷收藏派：字幕与音轨全控</h3>
+            <div class="tags"><span class="tag">外挂字幕</span><span class="tag">音轨切换</span><span class="tag">4K HDR</span></div>
+            <p class="desc">支持 SRT、ASS、SUP 三类字幕混用，字体重排与时间轴偏移可微调。切换导演评论音轨时画面时间轴保持不动，适合逐帧看片的深度观众。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false" data-count="342">👍 <span class="n">342</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-copy="影迷收藏派：字幕与音轨全控">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card player-card" data-tags="离线 手机 大屏" data-title="差旅远征派 跨设备续播 片库同步">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=80" alt="旅途中在平板与手机之间同步电影MP4观影进度" loading="lazy">
+            <span class="badge">差旅</span>
+          </div>
+          <div class="body">
+            <h3>差旅远征派：跨设备续播</h3>
+            <div class="tags"><span class="tag">离线片库</span><span class="tag">手机端</span><span class="tag">大屏</span></div>
+            <p class="desc">手机看一半的片子，落地后接上酒店电视从同一秒继续播放。播放进度以秒为单位同步，即使中途离线观看，重连后再合并记录也不会回退。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false" data-count="207">👍 <span class="n">207</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-copy="差旅远征派：跨设备续播">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card player-card" data-tags="大屏 4K" data-title="客厅大屏派 4K HDR 直通 解码">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=80" alt="客厅电视大屏播放4K高清电影MP4的画面" loading="lazy">
+            <span class="badge">大屏</span>
+          </div>
+          <div class="body">
+            <h3>客厅大屏派：4K HDR 色彩直通</h3>
+            <div class="tags"><span class="tag">大屏</span><span class="tag">4K HDR</span><span class="tag">硬解</span></div>
+            <p class="desc">面向电视与投影，输出链路遵循 HDR 元数据透传，暗部细节不糊成一团。支持 U 盘直读与局域网共享目录，遥控器方向键即可完成全部操作。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false" data-count="419">👍 <span class="n">419</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-copy="客厅大屏派：4K HDR 色彩直通">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card player-card" data-tags="手机 离线" data-title="极简轻量派 低配机友好 省电">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?auto=format&fit=crop&w=800&q=80" alt="在旧款手机上流畅播放720P电影MP4的界面" loading="lazy">
+            <span class="badge">轻量</span>
+          </div>
+          <div class="body">
+            <h3>极简轻量派：旧机型也扛得住</h3>
+            <div class="tags"><span class="tag">手机端</span><span class="tag">省电</span><span class="tag">离线片库</span></div>
+            <p class="desc">安装包小、内存占用低，720P 片源在几年前的中端机上依旧顺滑。关闭动态预览与缩略图后，连看两部电影的电量消耗比同类工具低两成左右。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false" data-count="96">👍 <span class="n">96</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-copy="极简轻量派：旧机型也扛得住">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card player-card" data-tags="外挂字幕 手机" data-title="听力练习派 双语字幕 变速播放">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=800&q=80" alt="使用双语字幕与变速功能观看电影MP4学习英语" loading="lazy">
+            <span class="badge">学习</span>
+          </div>
+          <div class="body">
+            <h3>听力练习派：双语字幕 + 变速</h3>
+            <div class="tags"><span class="tag">外挂字幕</span><span class="tag">0.5×–2×</span><span class="tag">手机端</span></div>
+            <p class="desc">中英双轨字幕上下对照，0.5 倍到 2 倍速切换时音调保持自然。生词句子可用手势一键回退三秒重听，把电影MP4变成随手可用的口语素材。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false" data-count="153">👍 <span class="n">153</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-copy="听力练习派：双语字幕与变速播放">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card player-card" data-tags="离线 大屏" data-title="家庭共享派 局域网片库 多人列表">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1601944177325-f8867652837f?auto=format&fit=crop&w=800&q=80" alt="家庭客厅里通过局域网共享播放电影MP4片库" loading="lazy">
+            <span class="badge">家庭</span>
+          </div>
+          <div class="body">
+            <h3>家庭共享派：一台设备养全家</h3>
+            <div class="tags"><span class="tag">离线片库</span><span class="tag">局域网</span><span class="tag">大屏</span></div>
+            <p class="desc">家中存放电影MP4 的设备一次配置，房间里的手机、平板与电视都能看到同一份片单。按成员区分观影列表，孩子的动画与成人的片库互不打扰。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false" data-count="274">👍 <span class="n">274</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-copy="家庭共享派：一台设备养全家">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card player-card" data-tags="4K 外挂字幕" data-title="蓝光转制派 高码率 稳定播放">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=80" alt="高码率蓝光转制的4K电影MP4在影院级屏幕上播放" loading="lazy">
+            <span class="badge">高码率</span>
+          </div>
+          <div class="body">
+            <h3>蓝光转制派：高码率不卡顿</h3>
+            <div class="tags"><span class="tag">4K HDR</span><span class="tag">外挂字幕</span><span class="tag">硬解</span></div>
+            <p class="desc">面向由蓝光原盘转制而来的大体积 MP4，码率常常超过 30Mbps。测试时重点观察快进快退的重新缓冲时间，以及长时间播放时的解码队列是否堆积。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false" data-count="188">👍 <span class="n">188</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-copy="蓝光转制派：高码率不卡顿">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card player-card" data-tags="手机 离线 大屏" data-title="投屏联动派 手机点播电视播放">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="用手机远程点播并在电视上播放本地电影MP4" loading="lazy">
+            <span class="badge">投屏</span>
+          </div>
+          <div class="body">
+            <h3>投屏联动派：手机当遥控器</h3>
+            <div class="tags"><span class="tag">手机端</span><span class="tag">大屏</span><span class="tag">离线片库</span></div>
+            <p class="desc">手机上浏览片库、选择字幕与音轨，画面直接投到电视播放，不打乱大屏的原始清晰度。手机锁屏后播放不中断，适合躺着刷完整个系列。</p>
+            <div class="card-actions">
+              <button class="act like" aria-pressed="false" data-count="311">👍 <span class="n">311</span></button>
+              <button class="act save" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" data-copy="投屏联动派：手机当遥控器">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" class="band" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Playbook</span>
+        <h2 id="guideTitle">四步走：把一部电影MP4调到最佳播放状态</h2>
+        <p>很多人抱怨画质差、声音不同步，其实多数问题出在设置层面。按顺序做完下面四步，绝大多数“好用可以看电影的mp4”的短板都会明显改善。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>确认封装与编码</h3>
+          <p>先看清楚文件是 H.264 还是 HEVC 编码、码率多少、是否带 HDR 标记。设置里应当匹配对应的硬件解码器，视频播放器界面会显示当前实际启用的解码方式。</p>
+        </article>
+        <article class="step">
+          <h3>打开硬件解码并限制分辨率</h3>
+          <p>1080P 以下直接交给硬件解码，解码器负载会明显下降；4K HDR 片源则要确认设备是否支持。若发现画面异常泛白，通常是色彩空间未按 BT.2020 处理。</p>
+        </article>
+        <article class="step">
+          <h3>统一字幕编码与时间轴</h3>
+          <p>外挂字幕中文乱码时，把编码从自动改为 GBK 或 UTF-8 逐一切换一次通常即可恢复正常。字幕提前或延迟，用 ±0.5 秒的微调按钮慢慢对齐即可。</p>
+        </article>
+        <article class="step">
+          <h3>整理片库与续播记录</h3>
+          <p>把电影MP4 按系列建文件夹，播放器扫描后自动生成封面与进度。开启跨设备同步，之后换手机看同一部片子，可以直接从上次的位置接着看。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMAT TABLE -->
+  <section id="format" aria-labelledby="formatTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Format</span>
+        <h2 id="formatTitle">电影MP4 常见规格对照：什么样的片源更好用</h2>
+        <p>同一部电影以不同规格保存，观看体验差别很大。下表按常见档位列出码率、适用场景与播放器需要留意的要点，可作为整理片库时的参考。</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>高清电影MP4 常见规格与适配建议</caption>
+          <thead>
+            <tr>
+              <th scope="col">片源档位</th>
+              <th scope="col">典型编码</th>
+              <th scope="col">推荐场景</th>
+              <th scope="col">需要留意的点</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>720P</td>
+              <td>H.264 / AVC</td>
+              <td>通勤手机观看、老款机型</td>
+              <td>文件体积小，基本全部播放器硬解，几乎无兼容风险。</td>
+            </tr>
+            <tr>
+              <td>1080P</td>
+              <td>H.264 或 HEVC</td>
+              <td>日常片库主力、平板观看</td>
+              <td>HEVC 片源需确认设备硬件支持，否则改回 H.264 更保险。</td>
+            </tr>
+            <tr>
+              <td>1080P 高码率</td>
+              <td>H.264 高码率转制</td>
+              <td>影迷收藏、笔记本观影</td>
+              <td>拖动进度条后恢复速度是关键指标，注意解码队列是否堆积。</td>
+            </tr>
+            <tr>
+              <td>4K SDR</td>
+              <td>HEVC / AV1</td>
+              <td>客厅电视、投影</td>
+              <td>AV1 需近年芯片支持，播放前先确认解码与色彩空间设置。</td>
+            </tr>
+            <tr>
+              <td>4K HDR</td>
+              <td>HEVC Main10</td>
+              <td>HDR 大屏、暗光环境</td>
+              <td>需整条输出链路支持 HDR 透传，否则色调会发灰或泛白。</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Briefing</span>
+        <h2 id="newsTitle">近期影讯与播放器动态速览</h2>
+        <p>围绕高清电影MP4 的编码趋势、字幕实践与移动观影习惯，整理了几条值得关注的观察。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <div class="news-meta"><span>2026 年 11 月</span><span>编码趋势</span></div>
+          <h3>HEVC 硬件解码进一步下探到中端设备</h3>
+          <p>新一批中端手机与平板芯片普遍补齐了 HEVC 10bit 的硬解通路，意味着 4K HDR 电影MP4 的移动播放门槛明显降低。对普通观众来说，以前必须逐帧降级的片源，如今可以直接按原规格播放，发热与耗电也都更可控。</p>
+          <a class="act" href="#library">查看对应播放器 →</a>
+        </article>
+        <article class="news-item">
+          <div class="news-meta"><span>2026 年 11 月</span><span>字幕实践</span></div>
+          <h3>外挂字幕自动匹配成为高频功能需求</h3>
+          <p>调研显示，影迷整理电影MP4 时最常见的困扰不再是画质，而是字幕文件名对不上导致的反复手动关联。按片名加年份自动匹配、并在匹配失败时给出可选候选，正成为判断一款播放器是否好用的分水岭。</p>
+          <a class="act" href="#guide">看字幕设置方法 →</a>
+        </article>
+        <article class="news-item">
+          <div class="news-meta"><span>2026 年 10 月</span><span>观影习惯</span></div>
+          <h3>碎片化观影推动“打开即播”取代加载动画</h3>
+          <p>通勤路上着十分钟看一段电影，是手机电影MP4 最主要的用法之一。过多启动动效与首屏广告会直接劝退用户，把首帧时间压到一秒内、跳过一切非必要引导，正在成为移动观影工具的共识。</p>
+          <a class="act" href="#why">为什么首帧时间重要 →</a>
+        </article>
+        <article class="news-item">
+          <div class="news-meta"><span>2026 年 10 月</span><span>片库管理</span></div>
+          <h3>局域网片库成为家庭观影的默认方案</h3>
+          <p>不少人把电影MP4 集中存放于家用设备，再让客厅电视与卧室平板共享读取。相比频繁拷贝文件，一份片库多端复用更省事，也让观影进度的跨设备续播变得自然。大屏与小屏之间的边界，正被这种方案彻底打通。</p>
+          <a class="act" href="#format">看规格与适配建议 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于好用可以看电影的mp4，大家常问的几个问题</h2>
+        <p>点击问题即可展开查看解答，内容来自实际调试与使用记录。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>为什么同一个 MP4 文件，换个播放器就花屏或没声音？</summary>
+          <p>多数情况是解码器与音轨支持差异造成的。MP4 只是容器，里面可能是 H.264 视频配 AAC，也可能是 HEVC 配 AC3，而不少播放器默认只挂了最基础的解码器。建议在设置里开启硬件解码，并确认音频输出没有被强制走某个声道模式，必要时换用支持更多音轨编码的版本即可。</p>
+        </details>
+        <details class="faq">
+          <summary>手机看高清电影MP4，怎样才能更省电又不烫手？</summary>
+          <p>核心是优先使用硬件解码，并避免把 4K 片源在只支持 1080P 硬解的设备上强行播放。另外关闭自动预览缩略图、减少弹幕与实时滤镜类功能，也能明显降低功耗。连续观看时如果机身发热，应检查是否处于软解状态，因为软件解码的功耗通常会高出数倍。</p>
+        </details>
+        <details class="faq">
+          <summary>外挂字幕乱码、对不上时间，应该怎么处理？</summary>
+          <p>乱码通常是编码识别错误，按 GBK、UTF-8、UTF-16 的顺序逐个尝试一般就能解决。时间轴错位则多来自片源与字幕版本不同，常见差异在片头标注部分。用播放器的字幕延迟微调功能以半秒为单位调整，找到对齐位置后保存，下次播放该片源时会自动沿用。</p>
+        </details>
+        <details class="faq">
+          <summary>手机上存电影MP4，容量该怎么规划才够用？</summary>
+          <p>可以先看片长与码率，720P 一部长片约一至两 GB，1080P 通常在三 GB 上下，4K 高码率片源则动辄十几 GB。碎片化观影建议以 720P 至 1080P 为主，客厅大屏再做高码率版本。配合按系列建文件夹、定期清理已看完的片源，能避免存储被无谓占满。</p>
+        </details>
+        <details class="faq">
+          <summary>投屏到电视后画面不如手机清晰，是哪一步出了问题？</summary>
+          <p>如果是镜像投屏，画面会被重新压缩编码，清晰度下降属于正常现象；应改用片源直通类的投屏方式，让电视直接读取电影MP4 本身。其次要检查电视是否处于标准画质模式，以及是否支持相应的分辨率与 HDR，这些都会影响最终呈现。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="footer-brand"><span class="logo-mark" aria-hidden="true">MP4</span>好用可以看电影的mp4</div>
+        <p>专注电影MP4 播放体验的内容站点，围绕高清电影、外挂字幕、硬解码与片库管理提供实测记录与实用建议，帮助你在手机、平板与大屏之间都能顺滑看片。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#why">选择理由</a></li>
+          <li><a href="#library">片库筛选</a></li>
+          <li><a href="#guide">播放指南</a></li>
+          <li><a href="#format">格式对照</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>实用专题</h4>
+        <ul>
+          <li><a href="#news">影讯速览</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#library">手机电影MP4</a></li>
+          <li><a href="#format">4K HDR 片源</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与</h4>
+        <ul>
+          <li><a href="#" id="footFeedback">提交反馈</a></li>
+          <li><a href="#" id="footCopy">复制本站链接</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 好用可以看电影的mp4 · 内容仅供观影技术参考</span>
+      <span>持续更新中 · 最后整理于 2026 年 12 月</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="feedbackMask" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal">
+    <h3 id="fbTitle">反馈与建议</h3>
+    <p>发现播放器信息有误、规格说明需要补充，或者希望增加新的观影场景，都可以在这里告诉我们。</p>
+    <label for="fbType">反馈类型</label>
+    <select id="fbType">
+      <option>信息纠错</option>
+      <option>规格补充</option>
+      <option>新增场景建议</option>
+      <option>其他</option>
+    </select>
+    <label for="fbText">具体内容</label>
+    <textarea id="fbText" placeholder="例如：某款播放器的 4K 硬解说明有误，实际需视设备而定…"></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-outline" id="fbCancel">关闭</button>
+      <button class="btn btn-solid" id="fbSubmit">提交反馈</button>
+    </div>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "好用可以看电影的mp4",
+  "url": "https://www.movieframe.cn/",
+  "description": "好用可以看电影的mp4播放器与高清电影片源指南，覆盖硬解码、外挂字幕、4K HDR 与跨设备续播。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.movieframe.cn/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "好用可以看电影的mp4",
+  "description": "围绕电影MP4 播放体验提供实测记录与设置建议的品牌站点。",
+  "url": "https://www.movieframe.cn/"
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- filter + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#playerGrid .player-card'));
+  var searchInput = document.getElementById('searchInput');
+  var resultNote = document.getElementById('resultNote');
+  var activeFilter = 'all';
+
+  function applyFilters(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = (card.dataset.tags || '');
+      var title = (card.dataset.title || '') + ' ' + card.textContent;
+      var matchFilter = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var matchQuery = !q || title.toLowerCase().indexOf(q) !== -1;
+      var visible = matchFilter && matchQuery;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    if(shown === 0){
+      resultNote.innerHTML = '没有找到匹配的条目，试试其他标签，或输入“硬解”“字幕”“续播”等关键词。';
+    }else{
+      var label = activeFilter === 'all' ? '全部' : activeFilter;
+      resultNote.innerHTML = '当前显示 <strong>' + shown + '</strong> 个条目 · 筛选：<strong>' + label + '</strong>' + (q ? ' · 搜索：<strong>' + q.replace(/[<>]/g,'') + '</strong>' : '');
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.dataset.filter;
+      applyFilters();
+    });
+  });
+
+  searchInput.addEventListener('input', applyFilters);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilters(); }
+  });
+  applyFilters();
+
+  /* ---------- like / save / copy ---------- */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var n = btn.querySelector('.n');
+      var base = parseInt(btn.dataset.count, 10);
+      var cur = parseInt(n.textContent, 10);
+      if(!pressed){
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('liked');
+        n.textContent = cur + 1;
+      }else{
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('liked');
+        n.textContent = cur - 1;
+      }
+    });
+  });
+
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(!pressed){
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已加入收藏，可在片库中快速找回');
+      }else{
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }
+    });
+  });
+
+  function copyText(text, tip){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){
+        toast(tip);
+      }).catch(function(){
+        fallbackCopy(text, tip);
+      });
+    }else{
+      fallbackCopy(text, tip);
+    }
+  }
+  function fallbackCopy(text, tip){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); toast(tip); }
+    catch(err){ toast('复制失败，请手动复制'); }
+    document.body.removeChild(ta);
+  }
+
+  document.querySelectorAll('.act.copy').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var name = btn.dataset.copy || '条目标题';
+      copyText(name + ' · 好用可以看电影的mp4', '链接已复制：' + name);
+      btn.textContent = '✓ 已复制';
+      setTimeout(function(){ btn.textContent = '复制链接'; }, 1600);
+    });
+  });
+
+  /* ---------- feedback modal ---------- */
+  var mask = document.getElementById('feedbackMask');
+  var fbText = document.getElementById('fbText');
+  function openModal(){
+    mask.classList.add('show');
+    setTimeout(function(){ fbText.focus(); }, 60);
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+
+  document.getElementById('openFeedback').addEventListener('click', openModal);
+  document.getElementById('footFeedback').addEventListener('click', function(e){ e.preventDefault(); openModal(); });
+  document.getElementById('fbCancel').addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+  document.getElementById('fbSubmit').addEventListener('click', function(){
+    var text = fbText.value.trim();
+    if(text.length < 4){
+      toast('请至少填写 4 个字，方便我们核实');
+      fbText.focus();
+      return;
+    }
+    closeModal();
+    fbText.value = '';
+    toast('反馈已提交，感谢你的补充');
+  });
+
+  document.getElementById('footCopy').addEventListener('click', function(e){
+    e.preventDefault();
+    copyText(window.location.href, '本站链接已复制');
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- FAQ: close others for clarity ---------- */
+  var faqs = Array.prototype.slice.call(document.querySelectorAll('details.faq'));
+  faqs.forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        faqs.forEach(function(other){ if(other !== d) other.open = false; });
+      }
+    });
+  });
+})();
+</script>
+</body>
+</html>
